@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %> | Mon Application
+    </title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">MonApp</div>
+            <ul class="nav-links">
+                <li><a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">Accueil</a></li>
+                <li><a href="/services" class="<%= currentPage === 'services' ? 'active' : '' %>">Nos Services</a></li>
+                <li><a href="/contact" class="<%= currentPage === 'contact' ? 'active' : '' %>">Nous Contacter</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1>Nos Services</h1>
+                <p>Découvrez ce que nous pouvons faire pour vous</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Développement Web</h3>
+                    <p>Création de sites web modernes et responsifs adaptés à vos besoins spécifiques.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Applications Mobiles</h3>
+                    <p>Développement d'applications iOS et Android pour toucher vos clients partout.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Design UI/UX</h3>
+                    <p>Création d'interfaces utilisateur intuitives et esthétiques pour une expérience optimale.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Maintenance</h3>
+                    <p>Support technique et maintenance continue pour garantir le bon fonctionnement de vos projets.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Consulting</h3>
+                    <p>Conseils personnalisés pour optimiser votre présence en ligne et vos processus métier.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Formation</h3>
+                    <p>Formations sur mesure pour vous aider à maîtriser les technologies modernes.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MonApp. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

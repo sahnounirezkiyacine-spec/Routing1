@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %> | Mon Application
+    </title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">MonApp</div>
+            <ul class="nav-links">
+                <li><a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">Accueil</a></li>
+                <li><a href="/services" class="<%= currentPage === 'services' ? 'active' : '' %>">Nos Services</a></li>
+                <li><a href="/contact" class="<%= currentPage === 'contact' ? 'active' : '' %>">Nous Contacter</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1>Bienvenue sur MonApp</h1>
+                <p>Votre solution professionnelle pour tous vos besoins</p>
+            </div>
+
+            <div
+                style="text-align: center; background: white; padding: 3rem; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+                <h2>Qui sommes-nous ?</h2>
+                <p style="margin: 2rem 0; font-size: 1.1rem;">
+                    Nous sommes une entreprise dédiée à fournir des solutions innovantes
+                    et de qualité pour répondre à tous vos besoins professionnels.
+                </p>
+                <p style="margin-bottom: 2rem;">
+                    Avec des années d'expérience et une équipe passionnée,
+                    nous mettons notre expertise à votre service.
+                </p>
+                <a href="/services" class="btn">Découvrir nos services</a>
+            </div>
+
+            <div class="hours-info">
+                <h3>🕐 Nos heures d'ouverture</h3>
+                <ul>
+                    <li><strong>Lundi - Vendredi :</strong> 9h00 - 17h00</li>
+                    <li class="closed"><strong>Samedi - Dimanche :</strong> Fermé</li>
+                </ul>
+                <p class="open">✓ Application accessible uniquement pendant ces horaires</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MonApp. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
